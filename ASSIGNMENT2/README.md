@@ -1,7 +1,9 @@
 
 # CS156 Assignment 2: Style or Topic?
 
-Exploring what neural networks read when they tell two writers apart (my essays vs. my roommate's).
+All of these notebook were run in COLAB, because I still have access to the free Google AI Pro membership that allows GPU use, and this allowed a lot of faster bigger computations. If this code is run, you will need to grant access to your workspace as it saves files on your personal drive. 
+
+The GPU files produce zip files as output, which are used as input to the `writeup/authorship_pipeline_2.ipynb`, which is the main file.
 
 - **Paper:** `writeup/paper/main.pdf` (source `main.tex`, all-conditions table `all_conditions.tex`)
 - **Appendix D (side experiments):** `writeup/paper/appendix_D.pdf`
